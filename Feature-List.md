@@ -5,6 +5,9 @@ A Criterion Collection clone
 ### 1. Hosting on Render (date?)
 
 ### 2. Account creation with demo login (2 days)
+- Users can create, log into, and log out of an account
+- A demo login will be available
+- CRUD features will be unavailable without login
 
 ### 3. A shopping cart (3 days)
 - Users can create and add items to a cart
@@ -22,5 +25,9 @@ A Criterion Collection clone
 - Users can browse a list of products with detail pages
 
 ### 7. Production README (1 day)
+
+### Bonus Possibilities
+- Users can create collections based on purchases or add films previously purchased to their collections
+- Users can browse by tag/category
 
 
