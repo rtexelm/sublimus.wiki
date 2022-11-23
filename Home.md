@@ -1,4 +1,4 @@
-Welcome to the sublimus wiki!
+Welcome to sublimus, a clone of the [Criterion Collection](https://www.criterion.com/)!
 
 - [Feature List](Feature-List)
 - [Backend Routes](Backend-Routes)
