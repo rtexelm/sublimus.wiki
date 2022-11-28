@@ -22,7 +22,7 @@
 |---------------|:---------:|---------------------------|
 | `id`          |  integer  | not null, primary key     |
 | `title`       |   string  | not null, indexed, unique |
-| `year`        |   string  | not null, indexed         |
+| `year`        |  integer  | not null, indexed         |
 | `description` |    text   | not null                  |
 | `price`       |   string  | not null                  |
 | `created_at`  |  datetime | not null                  |
