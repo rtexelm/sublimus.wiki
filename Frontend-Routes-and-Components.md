@@ -8,7 +8,7 @@
   - `SessionForm`
 - `/films`
   - `FilmIndex`
-- `/films/:id 
+- `/films/:id` 
   - `FilmShow`
 - `/users/:userId`
   - `Dashboard`
