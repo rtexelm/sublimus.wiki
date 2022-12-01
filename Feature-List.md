@@ -10,7 +10,7 @@ A Criterion Collection clone
 - CRUD features will be unavailable without login
 
 ### 3. A shopping cart (3 days)
-- Users can create and add items to a cart
+- Users can create and add(update) items to a cart
 - Users can delete items from carts
 - Users can view carts contents
 
@@ -20,9 +20,11 @@ A Criterion Collection clone
 
 ### 5. Search (3 days)
 - Users can search the store for products
+- Search through text
 
 ### 6. Product Listings (2 days)
-- Users can browse a list of products with detail pages
+- Users can browse a list of products 
+- Users can view detail pages of a product
 
 ### 7. Production README (1 day)
 
