@@ -30,6 +30,7 @@
 
 - index on `title, unique:true`
 - index on `year`
+- `belongs_to wishlist` 
 
 ## `wishlist`
 
@@ -45,5 +46,6 @@
 - `film_id` references `films`
 - index on `[:film_id, :user_id], unique: true`
 - `belongs_to user`
+- `has_many films`
 
 // Composite index on `film_id` to `user_id` prohibits multiple instances of the same film on a wishlist
