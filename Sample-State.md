@@ -37,7 +37,7 @@
             1: {
             id: 1, 
             userId: 12,
-            film_ids: [2, 3]
+            filmIds: [2, 3]
             }
         }
     },
