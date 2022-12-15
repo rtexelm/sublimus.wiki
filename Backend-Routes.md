@@ -20,11 +20,12 @@
 - `GET /api/films` - Return films
 - `GET /api/films/:id` - Return film show page
 
-### `wishlist` / `cart`
+### `cart`
 
 - `GET /api/user/cart/` - Return cart contents
 - `POST /api/user/cart/` - Add item to cart
-- `DELETE /apu/user/cart/` - Remove item from cart
+- `PATCH /api/user/cart/` - Update item in cart
+- `DELETE /api/user/cart/` - Remove item from cart
 
 
 
