@@ -33,23 +33,23 @@
                 email: "bluegan@hotmail.com",
             }
         },
-        wishlists: {
+        items: {
             1: {
             id: 1, 
             userId: 12,
-            filmIds: [2, 3]
+            filmId: [2, 3]
             }
         }
     },
     ui: {
-        cartModalOpen: true/false,
-        profileModalOpen: true/false,
+        cartMenuOpen: true/false,
+        profileMenuOpen: true/false,
         searchModalOpen: true/false,
         burgerModalOpen: true/false,
     },
     errors: {
         login: ["Incorrect email or password, please re-enter"],
     },
-    session: { currentUserId: 18 }
+    session: { sessionUser: 18 }
     
 }
