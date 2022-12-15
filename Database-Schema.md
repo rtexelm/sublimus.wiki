@@ -22,6 +22,7 @@
 |---------------|:---------:|---------------------------|
 | `id`          |  integer  | not null, primary key     |
 | `title`       |   string  | not null, indexed, unique |
+| `director`    |   string  | not null                  |
 | `year`        |  integer  | not null, indexed         |
 | `description` |    text   | not null                  |
 | `price`       |   string  | not null                  |
@@ -30,15 +31,16 @@
 
 - index on `title, unique:true`
 - index on `year`
-- `belongs_to wishlist` 
+- `has_many :cart_items` 
 
-## `wishlist`
+## `cart_items`
 
 | Column Name  | Data Type | Details                        |
 |--------------|:---------:|--------------------------------|
 | `id`         |  integer  | not null, primary key          |
 | `user_id`    |  integer  | not null, indexed, foreign key |
-| `film_id`     |  integer  | not null, indexed, foreign key |
+| `film_id`    |  integer  | not null, indexed, foreign key |
+| `quantity`   |  integer  | not null, indexed, foreign key |
 | `created_at` |  datetime | not null                       |
 | `updated_at` |  datetime | not null                       |
 
@@ -46,6 +48,6 @@
 - `film_id` references `films`
 - index on `[:film_id, :user_id], unique: true`
 - `belongs_to user`
-- `has_many films`
+- `belongs_to film`
 
-// Composite index on `film_id` to `user_id` prohibits multiple instances of the same film on a wishlist
+// Composite index on `film_id` to `user_id` prohibits multiple instances of the same film in a cart
