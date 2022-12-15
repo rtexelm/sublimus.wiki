@@ -6,13 +6,15 @@
   - `SessionForm`
 - `/signup`
   - `SessionForm`
-- `/users/:userId`
+- `/dashboard`
   - `Dashboard`
 - `/films`
   - `FilmIndex`
 - `/films/:id` 
   - `FilmShow`
-- `/users/:userId/cart`
+- `/cart`
   - `CartShow`
+- `/checkout`
+  - `CheckoutPage`
 
 
