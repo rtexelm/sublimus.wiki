@@ -13,7 +13,7 @@
 - `/films/:id` 
   - `FilmShow`
 - `/featured`
- - `FeaturedPage`
+  - `FeaturedPage`
 - `/cart`
   - `CartShow`
 - `/checkout`
