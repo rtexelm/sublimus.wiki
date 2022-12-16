@@ -18,7 +18,7 @@ A Criterion Collection clone
 - Users can view/edit their wishlist
 - Displays private information
 
-### 5. Search 1 days)
+### 5. Search (2 days)
 - Users can search the store for products
 - Search through text
 
