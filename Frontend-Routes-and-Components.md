@@ -12,6 +12,8 @@
   - `FilmIndex`
 - `/films/:id` 
   - `FilmShow`
+- `/featured`
+ - `FeaturedPage`
 - `/cart`
   - `CartShow`
 - `/checkout`
